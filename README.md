@@ -2,6 +2,14 @@
 
 A **Blender-style 3D editor that runs fully in Chrome**. No download, no installation, no sign-up — open `index.html` (or the hosted page) and start modelling.
 
+## ▶ Watch the tutorial
+
+
+
+https://github.com/user-attachments/assets/a9657dcd-9aab-4965-8f05-736997d06e9c
+
+
+
 > **Honest note:** this is **not official Blender**. Blender is a native desktop app; a true Blender-in-browser (WebAssembly) port is experimental and very heavy. This is a lightweight Blender-*style* editor built with [Three.js](https://threejs.org) that gives you the core workflow — viewport, gizmos, outliner, properties, import/export — instantly in a browser tab.
 
 ## ✨ Features
